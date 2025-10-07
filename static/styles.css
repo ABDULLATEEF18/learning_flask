@@ -1,0 +1,64 @@
+
+
+
+.portfolio_picture {
+                   width: 200px;             /* control image size */
+                   height: auto;
+                   border-radius: 10px;
+            }
+            .header {
+                 color: blue;              /* text color */
+                 text-align: center;       /* centers text horizontally */
+                   font-size: 24px;          /* make it bigger */
+                 font-weight: bold;        /* make it bold */
+                margin-top: 50px;         /* add space from the top */
+            }
+            .intro-text{
+                 max-width: 600px;
+                 font-size: 18px;
+                line-height: 1.6;
+                color:blue;
+            }
+            .about{
+                display: flex;            /* enables side-by-side layout */
+                align-items: center;      /* align image and text vertically */
+               justify-content: flex-start;  /* center the whole section */
+                gap: 20px;                /* space between picture and text */
+                margin: 30px auto;
+                 max-width: 900px;
+            }
+            .social_links{
+                text-align: center;
+                margin-top: 20px;
+            }
+            .social-links a {
+               margin: 0 10px;
+                font-size: 24px;
+                color: #333;        /* default color */
+                 text-decoration: none;
+                }
+
+             .social-links a:hover {
+                color: blue;        /* hover effect */
+                }
+
+            .bottom {
+                 text-align: center;
+                 padding: 10px;
+                 color: white;
+                  }
+        body{
+            background: linear-gradient(skyblue, lightgreen, red);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        .hobbies ul li {
+  font-size: 1.2em;      /* h3 size */
+  font-weight: bold;     /* make bold like h3 */
+}
+
+/* style.css */
+.dark-mode{
+    text-align: center;
+    
+}
